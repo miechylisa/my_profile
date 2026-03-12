@@ -1,0 +1,47 @@
+body {
+    background-color: #fdf0f5;
+    color: #4a3a4a;
+    font-family: Arial, sans-serif;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 30px;
+    line-height: 1.7;
+}
+
+h1 {
+    color: #c0627a;
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #9b5daa;
+    font-size: 1.3em;
+    margin-top: 30px;
+    margin-bottom: 8px;
+}
+
+p {
+    margin: 6px 0;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #e8c0d4;
+    margin: 25px 0;
+}
+
+.connect-heading {
+    font-size: 1.2em;
+    color: #c0627a;
+    letter-spacing: 2px;
+    margin: 12px 0;
+}
+
+.ascii-art {
+    color: #c48ab0;
+    font-size: 0.85em;
+    line-height: 1.4;
+    margin: 15px 0;
+    font-family: monospace;
+}
